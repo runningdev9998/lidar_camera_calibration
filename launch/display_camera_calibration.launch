@@ -44,6 +44,7 @@
         respawn="false"
         output="screen">
         
+        <!-- Remap input topics -->
         <remap from="image" to="$(arg camera)/image_color" />
     </node>
 
@@ -55,6 +56,7 @@
         respawn="false"
         output="screen">
         
+        <!-- Remap input topics -->
         <remap from="image" to="$(arg camera)/image_rect_color" />
     </node>
 
