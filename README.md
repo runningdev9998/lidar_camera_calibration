@@ -12,7 +12,7 @@ Run the following to clone the `lidar_camera_calibration` package in `ros_worksp
 
 ```
 cd ~/ros_workspace/src
-git clone https://github.com/heethesh/lidar_camera_calibration
+git clone https://github.com/runningdev9998/lidar_camera_calibration
 
 cd ~/ros_workspace/
 catkin_make
